@@ -1,0 +1,180 @@
+body {
+    margin: 0;
+    font-family: 'Roboto', sans-serif;
+}
+
+/* HEADER */
+.Header {
+    background-color: #4e4eff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 50px;
+}
+
+.logo {
+    width: 100px;
+}
+
+.ptn {
+    background-color: #ff3b42;
+    color: white;
+    border: none;
+    padding: 5px 20px;
+    border-radius: 15px;
+    transition: all 0.3s ease;
+}
+
+.ptn:hover {
+    background-color: #ff6268;
+    transform: scale(1.05);
+}
+
+.header_links a {
+    color: white;
+    padding: 5px 20px;
+    text-decoration: none;
+    border-radius: 15px;
+}
+
+.header_links a:hover {
+    background-color: #7575ff;
+}
+
+/* LANDING */
+.landing_page {
+    background-color: #4e4eff;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 25px 50px;
+    color: white;
+    border-radius: 0 0 50px 50px;
+}
+
+.landing_pag_left_section {
+    width: 400px;
+}
+
+.landing_page_image_container img {
+    width: 250px;
+    border-radius: 20px;
+}
+
+.landing_page_image:hover {
+    transform: scale(1.05);
+    transition: 0.3s;
+}
+
+/* SEARCH */
+.landing_page_search {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.landing_page_search input {
+    border-radius: 50px;
+    border: none;
+    outline: none;
+    height: 30px;
+    padding: 0 10px;
+}
+
+/* TRENDING */
+.trending-container {
+    padding: 25px 50px;
+}
+
+.trending-container span {
+    color: #4e4eff;
+    text-transform: uppercase;
+    font-size: 13px;
+}
+
+.trending-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.trending-header h1 {
+    margin: 0;
+}
+
+.trending-cards {
+    display: flex;
+    gap: 30px;
+}
+
+.card {
+    width: 300px;
+    background-color: #cfcfcf;
+        border-radius: 20px;
+}
+
+.card-thumb {
+    width: 100%;
+    border-radius: 20px;
+}
+
+.card-info {
+    display: flex;
+    justify-content: space-between;
+    padding: 5px 25px;
+    align-items: center;
+}
+
+.card-info img {
+    width: 50px;
+}
+
+/* huquq_almilkia */
+.huquq_almilkia {
+    width: 100%;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: space-between;
+    background-color: #cfcfcf;
+    padding: 20px 50px;
+    border-radius: 20px;
+}
+
+.right-ar {
+    text-align: right;
+}
+
+.left-en {
+    text-align: left;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+
+    body {
+        font-size: 14px;
+    }
+
+    .Header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .landing_page {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .landing_pag_left_section {
+        width: 100%;
+    }
+
+    .trending-cards {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card {
+        width: 90%;
+    }
+}
